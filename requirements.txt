@@ -1,0 +1,27 @@
+# Generado desde Pipfile para usuarios que no usan pipenv
+# Para instalar: pip install -r requirements.txt
+
+# LLM
+google-generativeai>=0.3.0
+
+# Text-to-Speech
+google-cloud-texttospeech>=2.14.0
+
+# Speech-to-Text
+openai-whisper>=20231117
+
+# Audio
+pyaudio>=0.2.13
+pydub>=0.25.1
+sounddevice>=0.4.6
+soundfile>=0.12.1
+
+# Utilidades
+python-dotenv>=1.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Desarrollo (opcional)
+# black>=23.0.0
+# flake8>=6.0.0
+# pytest>=7.4.0

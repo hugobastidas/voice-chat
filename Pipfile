@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+google-generativeai = "*"
+google-cloud-texttospeech = "*"
+openai-whisper = "*"
+python-dotenv = "*"
+pyaudio = "*"
+pydub = "*"
+sounddevice = "*"
+soundfile = "*"
+numpy = "*"
+scipy = "*"
+
+[dev-packages]
+black = "*"
+flake8 = "*"
+pytest = "*"
+
+[requires]
+python_version = "3.11"
